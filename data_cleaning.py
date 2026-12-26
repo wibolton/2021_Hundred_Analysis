@@ -93,7 +93,7 @@ def yaml_to_csv(match_file, output_file=False):
         else:
             return df1, df2, df3,None, info
 
-    elif length == 3:
+    elif length == 4:
         team_name1 = innings[0]['1st innings']['team']
         team_name2 = innings[1]['2nd innings']['team']
         team_name3 = innings[2]['3rd innings']['team']
